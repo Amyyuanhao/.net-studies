@@ -1,0 +1,27 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<form method="post" enctype="multipart/form-data" class="form-group">
+    <a class="btn btn-info" href="ImportFile?id=123">导出Excel模板</a>
+</form>
+<br />
+<br />
+<br />
+<form method="post" enctype="multipart/form-data" action="/FileInfo/ImportExcel" class="form-group">
+    <input name="file" type="file" id="file" />
+    <button id="btn_import" type="submit" class="btn btn-info">
+        <span class="glyphicon glyphicon-pencil"></span>Form表单提交导入
+    </button>
+</form>
+<br />
+<br />
+<br />
+<form method="post" enctype="multipart/form-data" class="form-group">
+    <a class="btn btn-info" href="JsFileView">通过JS导入Excel</a>
+</form>
+
+
